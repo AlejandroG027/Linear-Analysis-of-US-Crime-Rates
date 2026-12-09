@@ -1,6 +1,9 @@
 # Multivariate Linear Analysis of US Crime Rates
 
-## Breif Overview
+## Report
+[Click here to access the interactive report](https://alejandrog027.github.io/Linear-Analysis-of-US-Crime-Rates/)
+
+## Brief Overview
 
 This report investigates factors influencing crime present in 400 US cities. Using a multivariate, partially categorical, linear regression model, this report provides insight as to what variables could potentially predict the prevalence of crime.
 
